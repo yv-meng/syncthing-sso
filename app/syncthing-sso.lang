@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: Syncthing 的 TOS 认证网关、访问审计与 webhook 事件入口；把设备/文件夹/文件/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: Syncthing 的 TOS 认证网关、访问审计与 webhook 事件入口；把设备/文件夹/文件/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: Syncthing 的 TOS 认证网关、访问审计与 webhook 事件入口；把设备/文件夹/文件/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: Syncthing 的 TOS 认证网关、访问审计与 webhook 事件入口；把设备/文件夹/文件/分享/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Syncthing File Sync Hub"
+auth = "Awa"
+descript = "Syncthing File Sync Hub: TOS-authenticated gateway, access audit and webhook event bridge for Syncthing. Normalizes device, folder, file, share, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/syncthing-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
