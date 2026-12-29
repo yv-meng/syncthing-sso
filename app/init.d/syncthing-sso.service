@@ -1,0 +1,22 @@
+[Unit]
+Description=Syncthing File Sync Hub
+After=network.target
+
+[Service]
+Type=simple
+User=syncthing-sso
+Group=syncthing-sso
+ExecStart=/usr/local/syncthing-sso/bin/syncthing-sso
+Environment=DATA_DIR=/usr/local/syncthing-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/syncthing-sso/data /usr/local/syncthing-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
